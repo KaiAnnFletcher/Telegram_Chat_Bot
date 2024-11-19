@@ -1,0 +1,5 @@
+# run this command to install all packages: py -m pip install -r requirements.txt
+
+python-telegram-bot==13.0
+openai
+moviepy
