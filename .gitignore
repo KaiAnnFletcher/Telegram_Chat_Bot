@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+
+# API Key files
+openAI_API_key.txt
+Telegram_API_Key.txt
