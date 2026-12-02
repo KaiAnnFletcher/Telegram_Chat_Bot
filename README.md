@@ -1,8 +1,8 @@
 # Telegram Chat Bot
 
-Dominican University Assignment: MSSD-744 | Week 3
-
 A Python Telegram bot that uses OpenAI to respond to text and voice messages.
+
+Dominican University Assignment: MSSD-744 | Week 3
 
 ## Features
 
