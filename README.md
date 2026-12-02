@@ -1,5 +1,7 @@
 # Telegram Chat Bot
 
+Dominican University Assignment: MSSD-744 | Week 3
+
 A Python Telegram bot that uses OpenAI to respond to text and voice messages.
 
 ## Features
@@ -86,7 +88,7 @@ The bot begins polling Telegram for updates. Send it a text or voice message to 
 
 ## Model Configuration
 
-The text handler currently uses `gpt-4o-mini`. The voice handler still references `gpt-3.5-turbo`, which may be unavailable on an OpenAI account. OpenAI model availability changes over time, so replace it with a currently supported model if needed:
+Both the text and voice handlers currently use `gpt-4o-mini`. OpenAI model availability changes over time, so replace it with a currently supported model if needed:
 
 ```python
 response = openai.chat.completions.create(
